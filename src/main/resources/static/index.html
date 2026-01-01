@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>WebSocket Chat</title>
+    <style>
+        body{font-family:Arial,Helvetica,sans-serif;margin:16px}
+        #header{margin-bottom:8px}
+        #user{font-weight:bold}
+        #room{font-style:italic;color:#555;margin-left:8px}
+        #chat{white-space:pre-wrap;border:1px solid #ccc;padding:10px;height:300px;overflow:auto;background:#f9f9f9}
+        .msg-you{color:green}
+        .msg-other{color:black}
+        .msg-system{color:gray;font-style:italic}
+        .msg-private{color:blue}
+        #controls{margin-top:8px}
+        input[type=text]{padding:6px}
+        button{padding:6px 10px}
+    </style>
+</head>
+<body>
+<div id="header">
+    User: <span id="user">...</span>
+    <span id="room"></span>
+    &nbsp;&nbsp; <a href="/logout">Logout</a>
+</div>
+
+<div>
+    <strong>Commands:</strong>
+    <p>/help - list commands</p>
+</div>
+
+<div id="chat"></div>
+
+<div id="controls">
+    <input id="msg" type="text" placeholder="Message" style="width:70%">
+    <button id="sendBtn">Send</button>
+</div>
+
+<script src="/js/chat.js"></script>
+</body>
+</html>
